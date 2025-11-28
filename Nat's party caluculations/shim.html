@@ -1,0 +1,1300 @@
+<!DOCTYPE html>
+<!-- saved from url=(0132)blob:https://2su8h1vo4gid39wwgrpgp5hjzp2cwqjqe9jvp0088fg6obw4vd-h833788197.scf.usercontent.goog/cf37469f-6303-4e8b-8d5a-191150456cfb -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script>(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImYwZjI0YjNjZGNmMjUwNzA5NWVlMDNmZWQxYWExYzRjYzFjZjZlY2MiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMzMxNzcxNDgzNjgzNDU5MTU5NCIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjX2E3NzBkMjliMDAwNjIzODlfbmF0c19wYXJ0eV9hcHAuaHRtbC04MTUifSwiZXhwIjoxNzY0MzUxMzA3LCJpYXQiOjE3NjQzNDc3MDcsImFsZyI6IlJTMjU2In0.KdShWlU9elFRj-b9a-OJ3wghGenPUx42Mn1YAjdF9qzmDvwTh_pUSCNR6zq6fOt1Q4_392DeV-0eZH2RZXKm1lpdhqG7ArqlSJ26aou0-4QIAsAN_7hynPSM6-jHcGSJ1GaUAuYMKnh_X0OcCWkr1NQ8YA8ZgO97YEdldtI2Y0ifdOlYVxNb9gAq1p-I7OIGmo-DRB_Nk5A7R3JGLY97RAmqh3HT50u9KPusco03EQG4DG5z71rc8sZbe1_n4vC8VweYWmWQDK6kIABrHgyBjuIBE0zN_1BovOuqnnH-45Hc-WmziMpfcHqXdjDXA6NO-qVynIRhNzsXGLPwQKkJrw","c_a770d29b00062389_nats_party_app.html-815")</script><script>'use strict';var h=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function l(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var n=l(this);
+function p(a,b){if(b)a:{var d=n;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&h(d,a,{configurable:!0,writable:!0,value:b})}}function r(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function t(a){return r(a())}
+p("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});p("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function u(a,b){const d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);const c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var v=(()=>{let a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){const b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let x=null;function y(a={}){return x?x:a.l?x=a.l:x=w(window.getComputedStyle(document.documentElement))}function z(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function A(a,b={}){var d;if(!(d=b.width)){d=z(a,"border-left-width");var c=z(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=z(a,"border-top-width"),c=z(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function B(a){return new Promise((b,d)=>{const c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function C(a){return t(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function D(a,b,d){return t(function*(){const c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return C(c)})}
+var E=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||E(a,b)};function F(a,b){return y(b).map(d=>{const c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function G(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=v();try{b.className=`${b.className} ${f}`}catch(k){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=F(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function H(a){return a.search(/^(data:)/)!==-1}function I(a,b,d){return t(function*(){const c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);const e=yield c.blob();return new Promise((f,g)=>{const k=new FileReader;k.onerror=g;k.onloadend=()=>{try{f(d({o:c,result:k.result}))}catch(m){g(m)}};k.readAsDataURL(e)})})}const J={};function K(a,b,d){let c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function L(a,b,d){return t(function*(){const c=K(a,b,d.C);if(J[c]!=null)return J[c];d.u&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());let e;try{const f=yield I(a,d.i,({o:g,result:k})=>{b||(b=g.headers.get("Content-Type")||"");return k.split(/,/)[1]});e=`data:${b};base64,${f}`}catch(f){e=d.B||""}return J[c]=e})};const M={P:"application/font-woff",R:"application/font-woff",N:"application/font-truetype",v:"application/vnd.ms-fontobject",H:"image/png",F:"image/jpeg",D:"image/jpeg",A:"image/gif",M:"image/tiff",L:"image/svg+xml",O:"image/webp"};function N(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function O(a){return t(function*(){const b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):B(b)})}function aa(a,b){return t(function*(){if(a.currentSrc){var d=document.createElement("canvas");const c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return B(d)}d=a.poster;d=yield L(d,M[N(d).toLowerCase()]||"",b);return B(d)})}
+function ba(a,b){return t(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield P(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ca(a,b){return t(function*(){return E(a,HTMLCanvasElement)?O(a):E(a,HTMLVideoElement)?aa(a,b):E(a,HTMLIFrameElement)?ba(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function da(a,b,d){return t(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;let c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(E(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||E(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>P(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function ea(a,b,d){const c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):y(d).forEach(f=>{let g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);E(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function fa(a,b){E(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function ha(a,b){return t(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){const g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield P(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function P(a,b,d){return t(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ca(c,b)).then(c=>da(a,c,b)).then(c=>{E(c,Element)&&(ea(a,c,b),G(a,c,":before",b),G(a,c,":after",b),E(a,HTMLTextAreaElement)&&(c.textContent=a.value),E(a,HTMLInputElement)&&c.setAttribute("value",a.value),fa(a,c));return c}).then(c=>ha(c,b)):null})};const Q=/url\((['"]?)([^'"]+?)\1\)/g,ia=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,ja=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function ka(a){const b=[];a.replace(Q,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!H(d))}
+function la(a,b,d,c){return t(function*(){try{const e=d?(new URL(b,d||void 0)).toString():b;let f;f=yield L(e,M[N(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function ma(a,{I:b}){return b?a.replace(ja,d=>{for(;;){const [c,,e]=ia.exec(d)||[],f=c,g=e;if(!g)return"";if(g===b)return`src: ${f};`}}):a}
+function R(a,b,d){return t(function*(){if(a.search(Q)===-1)return a;const c=ma(a,d);return ka(c).reduce((e,f)=>e.then(g=>la(g,f,b,d)),Promise.resolve(c))})};function S(a,b,d){return t(function*(){var c;const e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield R(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function na(a,b){return t(function*(){(yield S("background",a,b))||(yield S("background-image",a,b));(yield S("mask",a,b))||(yield S("-webkit-mask",a,b))||(yield S("mask-image",a,b))||(yield S("-webkit-mask-image",a,b))})}
+function oa(a,b){return t(function*(){const d=E(a,HTMLImageElement);if(d&&!H(a.src)||E(a,SVGImageElement)&&!H(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield L(c,M[N(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.m?(...k)=>{try{f(b.m(...k))}catch(m){g(m)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function pa(a,b){return t(function*(){const d=w(a.childNodes).map(c=>T(c,b));yield Promise.all(d).then(()=>a)})}function T(a,b){return t(function*(){E(a,Element)&&(yield na(a,b),yield oa(a,b),yield pa(a,b))})};const U={};function V(a){return t(function*(){var b=U[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return U[a]=b})}function W(a,b){return t(function*(){let d=a.cssText;const c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>t(function*(){let g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return I(g,b.i,({result:k})=>{d=d.replace(f,`url(${k})`);return[f,k]})}));return Promise.all(e).then(()=>d)})}
+function X(a){if(a==null)return[];const b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function qa(a,b){return t(function*(){const d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let k=g+1;f=V(f.href).then(m=>W(m,b)).then(m=>X(m).forEach(q=>{try{e.insertRule(q,q.startsWith("@import")?k+=1:e.cssRules.length)}catch(Da){}})).catch(()=>{});c.push(f)}})}catch(f){const g=a.find(k=>k.href==null)||document.styleSheets[0];e.href!=null&&c.push(V(e.href).then(k=>W(k,b)).then(k=>X(k).forEach(m=>{g.insertRule(m,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function ra(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(Q)!==-1)}function sa(a,b){return t(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=w(a.ownerDocument.styleSheets);d=yield qa(d,b);return ra(d)})}
+function ta(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}const d=new Set;b(a);return d}function ua(a,b){return t(function*(){const d=yield sa(a,b),c=ta(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>R(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function va(a,b){return t(function*(){const d=b.j!=null?b.j:b.K?null:yield ua(a,b);if(d){const c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function wa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b),e=yield P(a,b,!0);yield va(e,b);yield T(e,b);u(e,b);return yield D(e,d,c)})}
+function xa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b);var e=yield wa(a,b);e=yield B(e);const f=document.createElement("canvas"),g=f.getContext("2d"),k=b.G||window.devicePixelRatio||1,m=b.h||d,q=b.g||c;f.width=m*k;f.height=q*k;!b.J&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=
+16384));f.style.width=`${m}`;f.style.height=`${q}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function ya(a,b={}){return t(function*(){return(yield xa(a,b)).toDataURL()})};const za=["gemini.google.com","corp.google.com","proxy.googlers.com"];function Y(){return document.body.querySelectorAll('[class*="animate"]').length>0}function Z(a){return t(function*(){try{return yield ya(a,{h:a.offsetWidth,g:a.offsetHeight})}catch(d){var b=a.offsetHeight;const c=document.createElement("canvas");c.width=a.offsetWidth;c.height=b;return c.toDataURL("image/png")}})}
+function Aa(){return t(function*(){const a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ba(a){return t(function*(){let b=document.body;if(Y()){var d=yield Aa();b=d;document.body.appendChild(d)}d=yield Z(b);Y()&&document.body.removeChild(b);window.parent.postMessage({type:"SEND_SCREENSHOT",image:d,topOffset:document.documentElement.scrollTop},a.origin)})}function Ca(a){return t(function*(){const b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}
+window.addEventListener("message",a=>t(function*(){if(za.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ba(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ca(a)))}}));
+</script><script>(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script>
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script>((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-2.5-flash-preview-09-2025","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-2.5-flash-image-preview","imageTransformModelName":"gemini-2.5-flash-image-preview","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"]})</script><script>(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Nat's Party Budget</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com/"></script>
+    
+    <!-- React & ReactDOM -->
+    <script crossorigin="anonymous" src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin="anonymous" src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    
+    <!-- Babel for JSX -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js" crossorigin="anonymous"></script>
+    
+    <!-- Web App Manifest Metadata -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#4f46e5">
+
+    <style>
+        /* Smooth interactions for mobile */
+        body { -webkit-tap-highlight-color: transparent; }
+        input[type="number"] { font-size: 16px; } /* Prevent zoom on iOS */
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.pointer-events-auto{pointer-events:auto}.fixed{position:fixed}.sticky{position:sticky}.bottom-6{bottom:1.5rem}.right-6{right:1.5rem}.top-0{top:0px}.z-10{z-index:10}.z-20{z-index:20}.mx-auto{margin-left:auto;margin-right:auto}.-mr-1{margin-right:-0.25rem}.mb-2{margin-bottom:0.5rem}.mr-4{margin-right:1rem}.mt-1{margin-top:0.25rem}.flex{display:flex}.h-4{height:1rem}.h-6{height:1.5rem}.h-8{height:2rem}.min-h-screen{min-height:100vh}.w-4{width:1rem}.w-6{width:1.5rem}.w-8{width:2rem}.w-full{width:100%}.min-w-0{min-width:0px}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.flex-col{flex-direction:column}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-indigo-600{--tw-bg-opacity:1;background-color:rgb(79 70 229 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/20{background-color:rgb(255 255 255 / 0.2)}.p-1{padding:0.25rem}.p-2{padding:0.5rem}.p-4{padding:1rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-24{padding-bottom:6rem}.font-sans{font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-indigo-100{--tw-text-opacity:1;color:rgb(224 231 255 / var(--tw-text-opacity, 1))}.text-indigo-600{--tw-text-opacity:1;color:rgb(79 70 229 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:scale-105:hover{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:bg-indigo-700:hover{--tw-bg-opacity:1;background-color:rgb(67 56 202 / var(--tw-bg-opacity, 1))}.hover\:text-red-500:hover{--tw-text-opacity:1;color:rgb(239 68 68 / var(--tw-text-opacity, 1))}.hover\:shadow-2xl:hover{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.active\:scale-95:active{--tw-scale-x:.95;--tw-scale-y:.95;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}</style><script>"use strict";
+
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _toConsumableArray(r) { return _arrayWithoutHoles(r) || _iterableToArray(r) || _unsupportedIterableToArray(r) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _iterableToArray(r) { if ("undefined" != typeof Symbol && null != r[Symbol.iterator] || null != r["@@iterator"]) return Array.from(r); }
+function _arrayWithoutHoles(r) { if (Array.isArray(r)) return _arrayLikeToArray(r); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
+function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
+function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
+function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return "Object" === t && r.constructor && (t = r.constructor.name), "Map" === t || "Set" === t ? Array.from(r) : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }
+function _arrayLikeToArray(r, a) { (null == a || a > r.length) && (a = r.length); for (var e = 0, n = Array(a); e < a; e++) n[e] = r[e]; return n; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(r) { if (Array.isArray(r)) return r; }
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+var _React = React,
+  useState = _React.useState,
+  useEffect = _React.useEffect;
+
+// --- ICON COMPONENTS (Inline SVGs to remove external dependencies) ---
+var Icon = function Icon(_ref) {
+  var path = _ref.path,
+    className = _ref.className;
+  return /*#__PURE__*/React.createElement("svg", {
+    xmlns: "http://www.w3.org/2000/svg",
+    viewBox: "0 0 24 24",
+    fill: "none",
+    stroke: "currentColor",
+    strokeWidth: "2",
+    strokeLinecap: "round",
+    strokeLinejoin: "round",
+    className: className
+  }, path);
+};
+var Plus = function Plus(props) {
+  return /*#__PURE__*/React.createElement(Icon, _extends({}, props, {
+    path: /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("line", {
+      x1: "12",
+      y1: "5",
+      x2: "12",
+      y2: "19"
+    }), /*#__PURE__*/React.createElement("line", {
+      x1: "5",
+      y1: "12",
+      x2: "19",
+      y2: "12"
+    }))
+  }));
+};
+var Trash2 = function Trash2(props) {
+  return /*#__PURE__*/React.createElement(Icon, _extends({}, props, {
+    path: /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("polyline", {
+      points: "3 6 5 6 21 6"
+    }), /*#__PURE__*/React.createElement("path", {
+      d: "M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"
+    }), /*#__PURE__*/React.createElement("line", {
+      x1: "10",
+      y1: "11",
+      x2: "10",
+      y2: "17"
+    }), /*#__PURE__*/React.createElement("line", {
+      x1: "14",
+      y1: "11",
+      x2: "14",
+      y2: "17"
+    }))
+  }));
+};
+var ShoppingBag = function ShoppingBag(props) {
+  return /*#__PURE__*/React.createElement(Icon, _extends({}, props, {
+    path: /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("path", {
+      d: "M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"
+    }), /*#__PURE__*/React.createElement("line", {
+      x1: "3",
+      y1: "6",
+      x2: "21",
+      y2: "6"
+    }), /*#__PURE__*/React.createElement("path", {
+      d: "M16 10a4 4 0 0 1-8 0"
+    }))
+  }));
+};
+var DollarSign = function DollarSign(props) {
+  return /*#__PURE__*/React.createElement(Icon, _extends({}, props, {
+    path: /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("line", {
+      x1: "12",
+      y1: "1",
+      x2: "12",
+      y2: "23"
+    }), /*#__PURE__*/React.createElement("path", {
+      d: "M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"
+    }))
+  }));
+};
+var Calculator = function Calculator(props) {
+  return /*#__PURE__*/React.createElement(Icon, _extends({}, props, {
+    path: /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("rect", {
+      x: "4",
+      y: "2",
+      width: "16",
+      height: "20",
+      rx: "2"
+    }), /*#__PURE__*/React.createElement("line", {
+      x1: "8",
+      y1: "6",
+      x2: "16",
+      y2: "6"
+    }), /*#__PURE__*/React.createElement("line", {
+      x1: "16",
+      y1: "14",
+      x2: "16",
+      y2: "18"
+    }), /*#__PURE__*/React.createElement("path", {
+      d: "M16 10h.01"
+    }), /*#__PURE__*/React.createElement("path", {
+      d: "M12 10h.01"
+    }), /*#__PURE__*/React.createElement("path", {
+      d: "M8 10h.01"
+    }), /*#__PURE__*/React.createElement("path", {
+      d: "M12 14h.01"
+    }), /*#__PURE__*/React.createElement("path", {
+      d: "M8 14h.01"
+    }), /*#__PURE__*/React.createElement("path", {
+      d: "M12 18h.01"
+    }), /*#__PURE__*/React.createElement("path", {
+      d: "M8 18h.01"
+    }))
+  }));
+};
+var Save = function Save(props) {
+  return /*#__PURE__*/React.createElement(Icon, _extends({}, props, {
+    path: /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("path", {
+      d: "M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"
+    }), /*#__PURE__*/React.createElement("polyline", {
+      points: "17 21 17 13 7 13 7 21"
+    }), /*#__PURE__*/React.createElement("polyline", {
+      points: "7 3 7 8 15 8"
+    }))
+  }));
+};
+var X = function X(props) {
+  return /*#__PURE__*/React.createElement(Icon, _extends({}, props, {
+    path: /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("line", {
+      x1: "18",
+      y1: "6",
+      x2: "6",
+      y2: "18"
+    }), /*#__PURE__*/React.createElement("line", {
+      x1: "6",
+      y1: "6",
+      x2: "18",
+      y2: "18"
+    }))
+  }));
+};
+var Tag = function Tag(props) {
+  return /*#__PURE__*/React.createElement(Icon, _extends({}, props, {
+    path: /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("path", {
+      d: "M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"
+    }), /*#__PURE__*/React.createElement("line", {
+      x1: "7",
+      y1: "7",
+      x2: "7.01",
+      y2: "7"
+    }))
+  }));
+};
+
+// --- MAIN APPLICATION COMPONENT ---
+function App() {
+  var initialData = [{
+    id: 1,
+    description: 'Candles',
+    quantity: 2,
+    price: 3.98
+  }, {
+    id: 2,
+    description: 'Paper plates',
+    quantity: 2,
+    price: 8.00
+  }, {
+    id: 3,
+    description: 'Balloons',
+    quantity: 3,
+    price: 4.50
+  }, {
+    id: 4,
+    description: 'headband',
+    quantity: 1,
+    price: 5.99
+  }, {
+    id: 5,
+    description: 'Spaghetti noodles',
+    quantity: 5,
+    price: 8.85
+  }];
+  var _useState = useState(function () {
+      try {
+        var saved = localStorage.getItem('nats-party-items');
+        return saved ? JSON.parse(saved) : initialData;
+      } catch (e) {
+        return initialData;
+      }
+    }),
+    _useState2 = _slicedToArray(_useState, 2),
+    items = _useState2[0],
+    setItems = _useState2[1];
+  var _useState3 = useState(false),
+    _useState4 = _slicedToArray(_useState3, 2),
+    isFormOpen = _useState4[0],
+    setIsFormOpen = _useState4[1];
+  var _useState5 = useState({
+      description: '',
+      quantity: '',
+      unitPrice: '',
+      price: ''
+    }),
+    _useState6 = _slicedToArray(_useState5, 2),
+    newItem = _useState6[0],
+    setNewItem = _useState6[1];
+  useEffect(function () {
+    try {
+      localStorage.setItem('nats-party-items', JSON.stringify(items));
+    } catch (e) {
+      console.warn("Could not save to localStorage (might be in private mode or file:// protocol)");
+    }
+  }, [items]);
+  var totalCost = items.reduce(function (sum, item) {
+    return sum + parseFloat(item.price || 0);
+  }, 0);
+
+  // Auto-calculate total price logic
+  useEffect(function () {
+    var qty = parseFloat(newItem.quantity);
+    var unit = parseFloat(newItem.unitPrice);
+    if (!isNaN(qty) && !isNaN(unit)) {
+      setNewItem(function (prev) {
+        return _objectSpread(_objectSpread({}, prev), {}, {
+          price: (qty * unit).toFixed(2)
+        });
+      });
+    }
+  }, [newItem.quantity, newItem.unitPrice]);
+  var handleAddItem = function handleAddItem(e) {
+    e.preventDefault();
+    if (!newItem.description || !newItem.price) return;
+    var item = {
+      id: Date.now(),
+      description: newItem.description,
+      quantity: parseFloat(newItem.quantity) || 1,
+      price: parseFloat(newItem.price)
+    };
+    setItems([].concat(_toConsumableArray(items), [item]));
+    setNewItem({
+      description: '',
+      quantity: '',
+      unitPrice: '',
+      price: ''
+    });
+    setIsFormOpen(false);
+  };
+  var handleDelete = function handleDelete(id) {
+    setItems(items.filter(function (item) {
+      return item.id !== id;
+    }));
+  };
+  var formatCurrency = function formatCurrency(val) {
+    return new Intl.NumberFormat('en-US', {
+      style: 'currency',
+      currency: 'USD'
+    }).format(val);
+  };
+  return /*#__PURE__*/React.createElement("div", {
+    className: "min-h-screen bg-slate-50 pb-24"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "bg-white shadow-sm sticky top-0 z-10"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "max-w-md mx-auto px-4 py-4"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex justify-between items-center mb-2"
+  }, /*#__PURE__*/React.createElement("h1", {
+    className: "text-xl font-bold text-indigo-600 flex items-center gap-2"
+  }, /*#__PURE__*/React.createElement(ShoppingBag, {
+    className: "w-6 h-6"
+  }), "Nat's Party"), /*#__PURE__*/React.createElement("button", {
+    onClick: function onClick() {
+      if (window.confirm('Reset to original CSV data? This clears changes.')) {
+        setItems(initialData);
+      }
+    },
+    className: "text-xs text-slate-400 hover:text-red-500"
+  }, "Reset")), /*#__PURE__*/React.createElement("div", {
+    className: "bg-indigo-600 rounded-xl p-4 text-white shadow-lg flex justify-between items-center transform transition-all active:scale-95"
+  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("p", {
+    className: "text-indigo-100 text-sm font-medium"
+  }, "Total Expenses"), /*#__PURE__*/React.createElement("p", {
+    className: "text-3xl font-bold"
+  }, formatCurrency(totalCost))), /*#__PURE__*/React.createElement("div", {
+    className: "bg-white/20 p-2 rounded-lg backdrop-blur-sm"
+  }, /*#__PURE__*/React.createElement(Calculator, {
+    className: "w-8 h-8 text-white"
+  }))))), /*#__PURE__*/React.createElement("div", {
+    className: "max-w-md mx-auto px-4 py-4 space-y-3"
+  }, items.length === 0 ? /*#__PURE__*/React.createElement("div", {
+    className: "text-center py-10 text-slate-400"
+  }, /*#__PURE__*/React.createElement("p", null, "No items yet."), /*#__PURE__*/React.createElement("p", {
+    className: "text-sm"
+  }, "Tap the + button to add one.")) : items.map(function (item) {
+    return /*#__PURE__*/React.createElement("div", {
+      key: item.id,
+      className: "bg-white p-4 rounded-xl shadow-sm border border-slate-100 flex justify-between items-center"
+    }, /*#__PURE__*/React.createElement("div", {
+      className: "flex-1 min-w-0 mr-4"
+    }, /*#__PURE__*/React.createElement("h3", {
+      className: "font-semibold text-slate-800 truncate"
+    }, item.description), /*#__PURE__*/React.createElement("div", {
+      className: "flex items-center gap-3 mt-1"
+    }, /*#__PURE__*/React.createElement("span", {
+      className: "text-xs font-medium bg-slate-100 text-slate-600 px-2 py-0.5 rounded-full"
+    }, "Qty: ", item.quantity), item.quantity > 0 && /*#__PURE__*/React.createElement("span", {
+      className: "text-xs text-slate-400"
+    }, "(", formatCurrency(item.price / item.quantity), " ea)"))), /*#__PURE__*/React.createElement("div", {
+      className: "flex flex-col items-end gap-2"
+    }, /*#__PURE__*/React.createElement("span", {
+      className: "font-bold text-lg text-slate-700"
+    }, formatCurrency(item.price)), /*#__PURE__*/React.createElement("button", {
+      onClick: function onClick() {
+        return handleDelete(item.id);
+      },
+      className: "text-slate-300 hover:text-red-500 transition-colors p-1 -mr-1",
+      "aria-label": "Delete item"
+    }, /*#__PURE__*/React.createElement(Trash2, {
+      className: "w-4 h-4"
+    }))));
+  })), !isFormOpen && /*#__PURE__*/React.createElement("div", {
+    className: "fixed bottom-6 right-6 z-20 max-w-md mx-auto w-full pointer-events-none flex justify-end px-6"
+  }, /*#__PURE__*/React.createElement("button", {
+    onClick: function onClick() {
+      return setIsFormOpen(true);
+    },
+    className: "pointer-events-auto bg-indigo-600 hover:bg-indigo-700 text-white p-4 rounded-full shadow-xl hover:shadow-2xl transition-all transform hover:scale-105 active:scale-95 flex items-center justify-center"
+  }, /*#__PURE__*/React.createElement(Plus, {
+    className: "w-8 h-8"
+  }))), isFormOpen && /*#__PURE__*/React.createElement("div", {
+    className: "fixed inset-0 z-30 flex items-end sm:items-center justify-center bg-black/50 backdrop-blur-sm p-4"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "bg-white w-full max-w-md rounded-2xl shadow-2xl overflow-hidden"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "p-4 border-b border-slate-100 flex justify-between items-center bg-slate-50"
+  }, /*#__PURE__*/React.createElement("h2", {
+    className: "font-bold text-lg text-slate-800"
+  }, "Add New Item"), /*#__PURE__*/React.createElement("button", {
+    onClick: function onClick() {
+      return setIsFormOpen(false);
+    },
+    className: "text-slate-400 hover:text-slate-600 bg-white p-1 rounded-full border border-slate-200"
+  }, /*#__PURE__*/React.createElement(X, {
+    className: "w-5 h-5"
+  }))), /*#__PURE__*/React.createElement("form", {
+    onSubmit: handleAddItem,
+    className: "p-5 space-y-4"
+  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("label", {
+    className: "block text-sm font-medium text-slate-600 mb-1"
+  }, "Description"), /*#__PURE__*/React.createElement("input", {
+    type: "text",
+    placeholder: "e.g., Party Hats",
+    autoFocus: true,
+    className: "w-full px-4 py-3 rounded-lg border border-slate-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none transition-all text-lg",
+    value: newItem.description,
+    onChange: function onChange(e) {
+      return setNewItem(_objectSpread(_objectSpread({}, newItem), {}, {
+        description: e.target.value
+      }));
+    }
+  })), /*#__PURE__*/React.createElement("div", {
+    className: "flex gap-4"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "w-1/3"
+  }, /*#__PURE__*/React.createElement("label", {
+    className: "block text-sm font-medium text-slate-600 mb-1"
+  }, "Qty"), /*#__PURE__*/React.createElement("input", {
+    type: "number",
+    placeholder: "1",
+    className: "w-full px-4 py-3 rounded-lg border border-slate-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none transition-all text-lg",
+    value: newItem.quantity,
+    onChange: function onChange(e) {
+      return setNewItem(_objectSpread(_objectSpread({}, newItem), {}, {
+        quantity: e.target.value
+      }));
+    }
+  })), /*#__PURE__*/React.createElement("div", {
+    className: "flex-1"
+  }, /*#__PURE__*/React.createElement("label", {
+    className: "block text-sm font-medium text-slate-600 mb-1"
+  }, "Price per Item"), /*#__PURE__*/React.createElement("div", {
+    className: "relative"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "absolute left-3 top-1/2 -translate-y-1/2 text-slate-400"
+  }, /*#__PURE__*/React.createElement(Tag, {
+    className: "w-4 h-4"
+  })), /*#__PURE__*/React.createElement("input", {
+    type: "number",
+    step: "0.01",
+    placeholder: "0.00",
+    className: "w-full pl-9 pr-4 py-3 rounded-lg border border-slate-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none transition-all text-lg",
+    value: newItem.unitPrice,
+    onChange: function onChange(e) {
+      return setNewItem(_objectSpread(_objectSpread({}, newItem), {}, {
+        unitPrice: e.target.value
+      }));
+    }
+  })))), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("label", {
+    className: "block text-sm font-medium text-slate-600 mb-1"
+  }, "Total Cost (Auto-calc)"), /*#__PURE__*/React.createElement("div", {
+    className: "relative"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "absolute left-3 top-1/2 -translate-y-1/2 text-slate-400"
+  }, /*#__PURE__*/React.createElement(DollarSign, {
+    className: "w-5 h-5"
+  })), /*#__PURE__*/React.createElement("input", {
+    type: "number",
+    step: "0.01",
+    placeholder: "0.00",
+    className: "w-full pl-10 pr-4 py-3 rounded-lg border border-slate-300 bg-slate-50 focus:bg-white focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none transition-all text-lg font-bold text-slate-700",
+    value: newItem.price,
+    onChange: function onChange(e) {
+      return setNewItem(_objectSpread(_objectSpread({}, newItem), {}, {
+        price: e.target.value
+      }));
+    }
+  }))), /*#__PURE__*/React.createElement("button", {
+    type: "submit",
+    disabled: !newItem.description || !newItem.price,
+    className: "w-full bg-indigo-600 disabled:bg-slate-300 hover:bg-indigo-700 text-white font-bold py-4 rounded-xl shadow-md transition-all mt-2 flex items-center justify-center gap-2"
+  }, /*#__PURE__*/React.createElement(Save, {
+    className: "w-5 h-5"
+  }), "Add Item")))));
+}
+var root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(/*#__PURE__*/React.createElement(App, null));
+//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJuYW1lcyI6WyJfUmVhY3QiLCJSZWFjdCIsInVzZVN0YXRlIiwidXNlRWZmZWN0IiwiSWNvbiIsIl9yZWYiLCJwYXRoIiwiY2xhc3NOYW1lIiwiY3JlYXRlRWxlbWVudCIsInhtbG5zIiwidmlld0JveCIsImZpbGwiLCJzdHJva2UiLCJzdHJva2VXaWR0aCIsInN0cm9rZUxpbmVjYXAiLCJzdHJva2VMaW5lam9pbiIsIlBsdXMiLCJwcm9wcyIsIl9leHRlbmRzIiwiRnJhZ21lbnQiLCJ4MSIsInkxIiwieDIiLCJ5MiIsIlRyYXNoMiIsInBvaW50cyIsImQiLCJTaG9wcGluZ0JhZyIsIkRvbGxhclNpZ24iLCJDYWxjdWxhdG9yIiwieCIsInkiLCJ3aWR0aCIsImhlaWdodCIsInJ4IiwiU2F2ZSIsIlgiLCJUYWciLCJBcHAiLCJpbml0aWFsRGF0YSIsImlkIiwiZGVzY3JpcHRpb24iLCJxdWFudGl0eSIsInByaWNlIiwiX3VzZVN0YXRlIiwic2F2ZWQiLCJsb2NhbFN0b3JhZ2UiLCJnZXRJdGVtIiwiSlNPTiIsInBhcnNlIiwiZSIsIl91c2VTdGF0ZTIiLCJfc2xpY2VkVG9BcnJheSIsIml0ZW1zIiwic2V0SXRlbXMiLCJfdXNlU3RhdGUzIiwiX3VzZVN0YXRlNCIsImlzRm9ybU9wZW4iLCJzZXRJc0Zvcm1PcGVuIiwiX3VzZVN0YXRlNSIsInVuaXRQcmljZSIsIl91c2VTdGF0ZTYiLCJuZXdJdGVtIiwic2V0TmV3SXRlbSIsInNldEl0ZW0iLCJzdHJpbmdpZnkiLCJjb25zb2xlIiwid2FybiIsInRvdGFsQ29zdCIsInJlZHVjZSIsInN1bSIsIml0ZW0iLCJwYXJzZUZsb2F0IiwicXR5IiwidW5pdCIsImlzTmFOIiwicHJldiIsIl9vYmplY3RTcHJlYWQiLCJ0b0ZpeGVkIiwiaGFuZGxlQWRkSXRlbSIsInByZXZlbnREZWZhdWx0IiwiRGF0ZSIsIm5vdyIsImNvbmNhdCIsIl90b0NvbnN1bWFibGVBcnJheSIsImhhbmRsZURlbGV0ZSIsImZpbHRlciIsImZvcm1hdEN1cnJlbmN5IiwidmFsIiwiSW50bCIsIk51bWJlckZvcm1hdCIsInN0eWxlIiwiY3VycmVuY3kiLCJmb3JtYXQiLCJvbkNsaWNrIiwid2luZG93IiwiY29uZmlybSIsImxlbmd0aCIsIm1hcCIsImtleSIsIm9uU3VibWl0IiwidHlwZSIsInBsYWNlaG9sZGVyIiwiYXV0b0ZvY3VzIiwidmFsdWUiLCJvbkNoYW5nZSIsInRhcmdldCIsInN0ZXAiLCJkaXNhYmxlZCIsInJvb3QiLCJSZWFjdERPTSIsImNyZWF0ZVJvb3QiLCJkb2N1bWVudCIsImdldEVsZW1lbnRCeUlkIiwicmVuZGVyIl0sInNvdXJjZXMiOlsiSW5saW5lIEJhYmVsIHNjcmlwdCJdLCJzb3VyY2VzQ29udGVudCI6WyJcbiAgICAgICAgY29uc3QgeyB1c2VTdGF0ZSwgdXNlRWZmZWN0IH0gPSBSZWFjdDtcblxuICAgICAgICAvLyAtLS0gSUNPTiBDT01QT05FTlRTIChJbmxpbmUgU1ZHcyB0byByZW1vdmUgZXh0ZXJuYWwgZGVwZW5kZW5jaWVzKSAtLS1cbiAgICAgICAgY29uc3QgSWNvbiA9ICh7IHBhdGgsIGNsYXNzTmFtZSB9KSA9PiAoXG4gICAgICAgICAgICA8c3ZnIFxuICAgICAgICAgICAgICAgIHhtbG5zPVwiaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmdcIiBcbiAgICAgICAgICAgICAgICB2aWV3Qm94PVwiMCAwIDI0IDI0XCIgXG4gICAgICAgICAgICAgICAgZmlsbD1cIm5vbmVcIiBcbiAgICAgICAgICAgICAgICBzdHJva2U9XCJjdXJyZW50Q29sb3JcIiBcbiAgICAgICAgICAgICAgICBzdHJva2VXaWR0aD1cIjJcIiBcbiAgICAgICAgICAgICAgICBzdHJva2VMaW5lY2FwPVwicm91bmRcIiBcbiAgICAgICAgICAgICAgICBzdHJva2VMaW5lam9pbj1cInJvdW5kXCIgXG4gICAgICAgICAgICAgICAgY2xhc3NOYW1lPXtjbGFzc05hbWV9XG4gICAgICAgICAgICA+XG4gICAgICAgICAgICAgICAge3BhdGh9XG4gICAgICAgICAgICA8L3N2Zz5cbiAgICAgICAgKTtcblxuICAgICAgICBjb25zdCBQbHVzID0gKHByb3BzKSA9PiA8SWNvbiB7Li4ucHJvcHN9IHBhdGg9ezw+PGxpbmUgeDE9XCIxMlwiIHkxPVwiNVwiIHgyPVwiMTJcIiB5Mj1cIjE5XCI+PC9saW5lPjxsaW5lIHgxPVwiNVwiIHkxPVwiMTJcIiB4Mj1cIjE5XCIgeTI9XCIxMlwiPjwvbGluZT48Lz59IC8+O1xuICAgICAgICBjb25zdCBUcmFzaDIgPSAocHJvcHMpID0+IDxJY29uIHsuLi5wcm9wc30gcGF0aD17PD48cG9seWxpbmUgcG9pbnRzPVwiMyA2IDUgNiAyMSA2XCI+PC9wb2x5bGluZT48cGF0aCBkPVwiTTE5IDZ2MTRhMiAyIDAgMCAxLTIgMkg3YTIgMiAwIDAgMS0yLTJWNm0zIDBWNGEyIDIgMCAwIDEgMi0yaDRhMiAyIDAgMCAxIDIgMnYyXCI+PC9wYXRoPjxsaW5lIHgxPVwiMTBcIiB5MT1cIjExXCIgeDI9XCIxMFwiIHkyPVwiMTdcIj48L2xpbmU+PGxpbmUgeDE9XCIxNFwiIHkxPVwiMTFcIiB4Mj1cIjE0XCIgeTI9XCIxN1wiPjwvbGluZT48Lz59IC8+O1xuICAgICAgICBjb25zdCBTaG9wcGluZ0JhZyA9IChwcm9wcykgPT4gPEljb24gey4uLnByb3BzfSBwYXRoPXs8PjxwYXRoIGQ9XCJNNiAyTDMgNnYxNGEyIDIgMCAwIDAgMiAyaDE0YTIgMiAwIDAgMCAyLTJWNmwtMy00elwiPjwvcGF0aD48bGluZSB4MT1cIjNcIiB5MT1cIjZcIiB4Mj1cIjIxXCIgeTI9XCI2XCI+PC9saW5lPjxwYXRoIGQ9XCJNMTYgMTBhNCA0IDAgMCAxLTggMFwiPjwvcGF0aD48Lz59IC8+O1xuICAgICAgICBjb25zdCBEb2xsYXJTaWduID0gKHByb3BzKSA9PiA8SWNvbiB7Li4ucHJvcHN9IHBhdGg9ezw+PGxpbmUgeDE9XCIxMlwiIHkxPVwiMVwiIHgyPVwiMTJcIiB5Mj1cIjIzXCI+PC9saW5lPjxwYXRoIGQ9XCJNMTcgNUg5LjVhMy41IDMuNSAwIDAgMCAwIDdoNWEzLjUgMy41IDAgMCAxIDAgN0g2XCI+PC9wYXRoPjwvPn0gLz47XG4gICAgICAgIGNvbnN0IENhbGN1bGF0b3IgPSAocHJvcHMpID0+IDxJY29uIHsuLi5wcm9wc30gcGF0aD17PD48cmVjdCB4PVwiNFwiIHk9XCIyXCIgd2lkdGg9XCIxNlwiIGhlaWdodD1cIjIwXCIgcng9XCIyXCI+PC9yZWN0PjxsaW5lIHgxPVwiOFwiIHkxPVwiNlwiIHgyPVwiMTZcIiB5Mj1cIjZcIj48L2xpbmU+PGxpbmUgeDE9XCIxNlwiIHkxPVwiMTRcIiB4Mj1cIjE2XCIgeTI9XCIxOFwiPjwvbGluZT48cGF0aCBkPVwiTTE2IDEwaC4wMVwiPjwvcGF0aD48cGF0aCBkPVwiTTEyIDEwaC4wMVwiPjwvcGF0aD48cGF0aCBkPVwiTTggMTBoLjAxXCI+PC9wYXRoPjxwYXRoIGQ9XCJNMTIgMTRoLjAxXCI+PC9wYXRoPjxwYXRoIGQ9XCJNOCAxNGguMDFcIj48L3BhdGg+PHBhdGggZD1cIk0xMiAxOGguMDFcIj48L3BhdGg+PHBhdGggZD1cIk04IDE4aC4wMVwiPjwvcGF0aD48Lz59IC8+O1xuICAgICAgICBjb25zdCBTYXZlID0gKHByb3BzKSA9PiA8SWNvbiB7Li4ucHJvcHN9IHBhdGg9ezw+PHBhdGggZD1cIk0xOSAyMUg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDExbDUgNXYxMWEyIDIgMCAwIDEtMiAyelwiPjwvcGF0aD48cG9seWxpbmUgcG9pbnRzPVwiMTcgMjEgMTcgMTMgNyAxMyA3IDIxXCI+PC9wb2x5bGluZT48cG9seWxpbmUgcG9pbnRzPVwiNyAzIDcgOCAxNSA4XCI+PC9wb2x5bGluZT48Lz59IC8+O1xuICAgICAgICBjb25zdCBYID0gKHByb3BzKSA9PiA8SWNvbiB7Li4ucHJvcHN9IHBhdGg9ezw+PGxpbmUgeDE9XCIxOFwiIHkxPVwiNlwiIHgyPVwiNlwiIHkyPVwiMThcIj48L2xpbmU+PGxpbmUgeDE9XCI2XCIgeTE9XCI2XCIgeDI9XCIxOFwiIHkyPVwiMThcIj48L2xpbmU+PC8+fSAvPjtcbiAgICAgICAgY29uc3QgVGFnID0gKHByb3BzKSA9PiA8SWNvbiB7Li4ucHJvcHN9IHBhdGg9ezw+PHBhdGggZD1cIk0yMC41OSAxMy40MWwtNy4xNyA3LjE3YTIgMiAwIDAgMS0yLjgzIDBMMiAxMlYyaDEwbDguNTkgOC41OWEyIDIgMCAwIDEgMCAyLjgyelwiPjwvcGF0aD48bGluZSB4MT1cIjdcIiB5MT1cIjdcIiB4Mj1cIjcuMDFcIiB5Mj1cIjdcIj48L2xpbmU+PC8+fSAvPjtcblxuICAgICAgICAvLyAtLS0gTUFJTiBBUFBMSUNBVElPTiBDT01QT05FTlQgLS0tXG4gICAgICAgIGZ1bmN0aW9uIEFwcCgpIHtcbiAgICAgICAgICAgIGNvbnN0IGluaXRpYWxEYXRhID0gW1xuICAgICAgICAgICAgICAgIHsgaWQ6IDEsIGRlc2NyaXB0aW9uOiAnQ2FuZGxlcycsIHF1YW50aXR5OiAyLCBwcmljZTogMy45OCB9LFxuICAgICAgICAgICAgICAgIHsgaWQ6IDIsIGRlc2NyaXB0aW9uOiAnUGFwZXIgcGxhdGVzJywgcXVhbnRpdHk6IDIsIHByaWNlOiA4LjAwIH0sXG4gICAgICAgICAgICAgICAgeyBpZDogMywgZGVzY3JpcHRpb246ICdCYWxsb29ucycsIHF1YW50aXR5OiAzLCBwcmljZTogNC41MCB9LFxuICAgICAgICAgICAgICAgIHsgaWQ6IDQsIGRlc2NyaXB0aW9uOiAnaGVhZGJhbmQnLCBxdWFudGl0eTogMSwgcHJpY2U6IDUuOTkgfSxcbiAgICAgICAgICAgICAgICB7IGlkOiA1LCBkZXNjcmlwdGlvbjogJ1NwYWdoZXR0aSBub29kbGVzJywgcXVhbnRpdHk6IDUsIHByaWNlOiA4Ljg1IH0sXG4gICAgICAgICAgICBdO1xuXG4gICAgICAgICAgICBjb25zdCBbaXRlbXMsIHNldEl0ZW1zXSA9IHVzZVN0YXRlKCgpID0+IHtcbiAgICAgICAgICAgICAgICB0cnkge1xuICAgICAgICAgICAgICAgICAgICBjb25zdCBzYXZlZCA9IGxvY2FsU3RvcmFnZS5nZXRJdGVtKCduYXRzLXBhcnR5LWl0ZW1zJyk7XG4gICAgICAgICAgICAgICAgICAgIHJldHVybiBzYXZlZCA/IEpTT04ucGFyc2Uoc2F2ZWQpIDogaW5pdGlhbERhdGE7XG4gICAgICAgICAgICAgICAgfSBjYXRjaCAoZSkge1xuICAgICAgICAgICAgICAgICAgICByZXR1cm4gaW5pdGlhbERhdGE7XG4gICAgICAgICAgICAgICAgfVxuICAgICAgICAgICAgfSk7XG5cbiAgICAgICAgICAgIGNvbnN0IFtpc0Zvcm1PcGVuLCBzZXRJc0Zvcm1PcGVuXSA9IHVzZVN0YXRlKGZhbHNlKTtcbiAgICAgICAgICAgIGNvbnN0IFtuZXdJdGVtLCBzZXROZXdJdGVtXSA9IHVzZVN0YXRlKHsgZGVzY3JpcHRpb246ICcnLCBxdWFudGl0eTogJycsIHVuaXRQcmljZTogJycsIHByaWNlOiAnJyB9KTtcblxuICAgICAgICAgICAgdXNlRWZmZWN0KCgpID0+IHtcbiAgICAgICAgICAgICAgICB0cnkge1xuICAgICAgICAgICAgICAgICAgICBsb2NhbFN0b3JhZ2Uuc2V0SXRlbSgnbmF0cy1wYXJ0eS1pdGVtcycsIEpTT04uc3RyaW5naWZ5KGl0ZW1zKSk7XG4gICAgICAgICAgICAgICAgfSBjYXRjaCAoZSkge1xuICAgICAgICAgICAgICAgICAgICBjb25zb2xlLndhcm4oXCJDb3VsZCBub3Qgc2F2ZSB0byBsb2NhbFN0b3JhZ2UgKG1pZ2h0IGJlIGluIHByaXZhdGUgbW9kZSBvciBmaWxlOi8vIHByb3RvY29sKVwiKTtcbiAgICAgICAgICAgICAgICB9XG4gICAgICAgICAgICB9LCBbaXRlbXNdKTtcblxuICAgICAgICAgICAgY29uc3QgdG90YWxDb3N0ID0gaXRlbXMucmVkdWNlKChzdW0sIGl0ZW0pID0+IHN1bSArIHBhcnNlRmxvYXQoaXRlbS5wcmljZSB8fCAwKSwgMCk7XG5cbiAgICAgICAgICAgIC8vIEF1dG8tY2FsY3VsYXRlIHRvdGFsIHByaWNlIGxvZ2ljXG4gICAgICAgICAgICB1c2VFZmZlY3QoKCkgPT4ge1xuICAgICAgICAgICAgICAgIGNvbnN0IHF0eSA9IHBhcnNlRmxvYXQobmV3SXRlbS5xdWFudGl0eSk7XG4gICAgICAgICAgICAgICAgY29uc3QgdW5pdCA9IHBhcnNlRmxvYXQobmV3SXRlbS51bml0UHJpY2UpO1xuICAgICAgICAgICAgICAgIFxuICAgICAgICAgICAgICAgIGlmICghaXNOYU4ocXR5KSAmJiAhaXNOYU4odW5pdCkpIHtcbiAgICAgICAgICAgICAgICBzZXROZXdJdGVtKHByZXYgPT4gKHsgLi4ucHJldiwgcHJpY2U6IChxdHkgKiB1bml0KS50b0ZpeGVkKDIpIH0pKTtcbiAgICAgICAgICAgICAgICB9XG4gICAgICAgICAgICB9LCBbbmV3SXRlbS5xdWFudGl0eSwgbmV3SXRlbS51bml0UHJpY2VdKTtcblxuICAgICAgICAgICAgY29uc3QgaGFuZGxlQWRkSXRlbSA9IChlKSA9PiB7XG4gICAgICAgICAgICAgICAgZS5wcmV2ZW50RGVmYXVsdCgpO1xuICAgICAgICAgICAgICAgIGlmICghbmV3SXRlbS5kZXNjcmlwdGlvbiB8fCAhbmV3SXRlbS5wcmljZSkgcmV0dXJuO1xuXG4gICAgICAgICAgICAgICAgY29uc3QgaXRlbSA9IHtcbiAgICAgICAgICAgICAgICAgICAgaWQ6IERhdGUubm93KCksXG4gICAgICAgICAgICAgICAgICAgIGRlc2NyaXB0aW9uOiBuZXdJdGVtLmRlc2NyaXB0aW9uLFxuICAgICAgICAgICAgICAgICAgICBxdWFudGl0eTogcGFyc2VGbG9hdChuZXdJdGVtLnF1YW50aXR5KSB8fCAxLCBcbiAgICAgICAgICAgICAgICAgICAgcHJpY2U6IHBhcnNlRmxvYXQobmV3SXRlbS5wcmljZSksXG4gICAgICAgICAgICAgICAgfTtcblxuICAgICAgICAgICAgICAgIHNldEl0ZW1zKFsuLi5pdGVtcywgaXRlbV0pO1xuICAgICAgICAgICAgICAgIHNldE5ld0l0ZW0oeyBkZXNjcmlwdGlvbjogJycsIHF1YW50aXR5OiAnJywgdW5pdFByaWNlOiAnJywgcHJpY2U6ICcnIH0pO1xuICAgICAgICAgICAgICAgIHNldElzRm9ybU9wZW4oZmFsc2UpO1xuICAgICAgICAgICAgfTtcblxuICAgICAgICAgICAgY29uc3QgaGFuZGxlRGVsZXRlID0gKGlkKSA9PiB7XG4gICAgICAgICAgICAgICAgc2V0SXRlbXMoaXRlbXMuZmlsdGVyKGl0ZW0gPT4gaXRlbS5pZCAhPT0gaWQpKTtcbiAgICAgICAgICAgIH07XG5cbiAgICAgICAgICAgIGNvbnN0IGZvcm1hdEN1cnJlbmN5ID0gKHZhbCkgPT4ge1xuICAgICAgICAgICAgICAgIHJldHVybiBuZXcgSW50bC5OdW1iZXJGb3JtYXQoJ2VuLVVTJywgeyBzdHlsZTogJ2N1cnJlbmN5JywgY3VycmVuY3k6ICdVU0QnIH0pLmZvcm1hdCh2YWwpO1xuICAgICAgICAgICAgfTtcblxuICAgICAgICAgICAgcmV0dXJuIChcbiAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cIm1pbi1oLXNjcmVlbiBiZy1zbGF0ZS01MCBwYi0yNFwiPlxuICAgICAgICAgICAgICAgIFxuICAgICAgICAgICAgICAgIHsvKiBIZWFkZXIgJiBUb3RhbCBCYW5uZXIgKi99XG4gICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJiZy13aGl0ZSBzaGFkb3ctc20gc3RpY2t5IHRvcC0wIHotMTBcIj5cbiAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJtYXgtdy1tZCBteC1hdXRvIHB4LTQgcHktNFwiPlxuICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cImZsZXgganVzdGlmeS1iZXR3ZWVuIGl0ZW1zLWNlbnRlciBtYi0yXCI+XG4gICAgICAgICAgICAgICAgICAgICAgICA8aDEgY2xhc3NOYW1lPVwidGV4dC14bCBmb250LWJvbGQgdGV4dC1pbmRpZ28tNjAwIGZsZXggaXRlbXMtY2VudGVyIGdhcC0yXCI+XG4gICAgICAgICAgICAgICAgICAgICAgICA8U2hvcHBpbmdCYWcgY2xhc3NOYW1lPVwidy02IGgtNlwiIC8+XG4gICAgICAgICAgICAgICAgICAgICAgICBOYXQncyBQYXJ0eVxuICAgICAgICAgICAgICAgICAgICAgICAgPC9oMT5cbiAgICAgICAgICAgICAgICAgICAgICAgIDxidXR0b24gXG4gICAgICAgICAgICAgICAgICAgICAgICBvbkNsaWNrPXsoKSA9PiB7XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYod2luZG93LmNvbmZpcm0oJ1Jlc2V0IHRvIG9yaWdpbmFsIENTViBkYXRhPyBUaGlzIGNsZWFycyBjaGFuZ2VzLicpKSB7XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgc2V0SXRlbXMoaW5pdGlhbERhdGEpO1xuICAgICAgICAgICAgICAgICAgICAgICAgICAgIH1cbiAgICAgICAgICAgICAgICAgICAgICAgIH19XG4gICAgICAgICAgICAgICAgICAgICAgICBjbGFzc05hbWU9XCJ0ZXh0LXhzIHRleHQtc2xhdGUtNDAwIGhvdmVyOnRleHQtcmVkLTUwMFwiXG4gICAgICAgICAgICAgICAgICAgICAgICA+XG4gICAgICAgICAgICAgICAgICAgICAgICBSZXNldFxuICAgICAgICAgICAgICAgICAgICAgICAgPC9idXR0b24+XG4gICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICBcbiAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJiZy1pbmRpZ28tNjAwIHJvdW5kZWQteGwgcC00IHRleHQtd2hpdGUgc2hhZG93LWxnIGZsZXgganVzdGlmeS1iZXR3ZWVuIGl0ZW1zLWNlbnRlciB0cmFuc2Zvcm0gdHJhbnNpdGlvbi1hbGwgYWN0aXZlOnNjYWxlLTk1XCI+XG4gICAgICAgICAgICAgICAgICAgICAgICA8ZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPVwidGV4dC1pbmRpZ28tMTAwIHRleHQtc20gZm9udC1tZWRpdW1cIj5Ub3RhbCBFeHBlbnNlczwvcD5cbiAgICAgICAgICAgICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT1cInRleHQtM3hsIGZvbnQtYm9sZFwiPntmb3JtYXRDdXJyZW5jeSh0b3RhbENvc3QpfTwvcD5cbiAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJiZy13aGl0ZS8yMCBwLTIgcm91bmRlZC1sZyBiYWNrZHJvcC1ibHVyLXNtXCI+XG4gICAgICAgICAgICAgICAgICAgICAgICA8Q2FsY3VsYXRvciBjbGFzc05hbWU9XCJ3LTggaC04IHRleHQtd2hpdGVcIiAvPlxuICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICAgICA8L2Rpdj5cblxuICAgICAgICAgICAgICAgIHsvKiBJdGVtcyBMaXN0ICovfVxuICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwibWF4LXctbWQgbXgtYXV0byBweC00IHB5LTQgc3BhY2UteS0zXCI+XG4gICAgICAgICAgICAgICAgICAgIHtpdGVtcy5sZW5ndGggPT09IDAgPyAoXG4gICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwidGV4dC1jZW50ZXIgcHktMTAgdGV4dC1zbGF0ZS00MDBcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgIDxwPk5vIGl0ZW1zIHlldC48L3A+XG4gICAgICAgICAgICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9XCJ0ZXh0LXNtXCI+VGFwIHRoZSArIGJ1dHRvbiB0byBhZGQgb25lLjwvcD5cbiAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICkgOiAoXG4gICAgICAgICAgICAgICAgICAgIGl0ZW1zLm1hcCgoaXRlbSkgPT4gKFxuICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBrZXk9e2l0ZW0uaWR9IGNsYXNzTmFtZT1cImJnLXdoaXRlIHAtNCByb3VuZGVkLXhsIHNoYWRvdy1zbSBib3JkZXIgYm9yZGVyLXNsYXRlLTEwMCBmbGV4IGp1c3RpZnktYmV0d2VlbiBpdGVtcy1jZW50ZXJcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiZmxleC0xIG1pbi13LTAgbXItNFwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxoMyBjbGFzc05hbWU9XCJmb250LXNlbWlib2xkIHRleHQtc2xhdGUtODAwIHRydW5jYXRlXCI+e2l0ZW0uZGVzY3JpcHRpb259PC9oMz5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cImZsZXggaXRlbXMtY2VudGVyIGdhcC0zIG10LTFcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9XCJ0ZXh0LXhzIGZvbnQtbWVkaXVtIGJnLXNsYXRlLTEwMCB0ZXh0LXNsYXRlLTYwMCBweC0yIHB5LTAuNSByb3VuZGVkLWZ1bGxcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgUXR5OiB7aXRlbS5xdWFudGl0eX1cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L3NwYW4+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAge2l0ZW0ucXVhbnRpdHkgPiAwICYmIChcbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPVwidGV4dC14cyB0ZXh0LXNsYXRlLTQwMFwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAoe2Zvcm1hdEN1cnJlbmN5KGl0ZW0ucHJpY2UgLyBpdGVtLnF1YW50aXR5KX0gZWEpXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvc3Bhbj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICApfVxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICBcbiAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiZmxleCBmbGV4LWNvbCBpdGVtcy1lbmQgZ2FwLTJcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9XCJmb250LWJvbGQgdGV4dC1sZyB0ZXh0LXNsYXRlLTcwMFwiPntmb3JtYXRDdXJyZW5jeShpdGVtLnByaWNlKX08L3NwYW4+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgPGJ1dHRvbiBcbiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbkNsaWNrPXsoKSA9PiBoYW5kbGVEZWxldGUoaXRlbS5pZCl9XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgY2xhc3NOYW1lPVwidGV4dC1zbGF0ZS0zMDAgaG92ZXI6dGV4dC1yZWQtNTAwIHRyYW5zaXRpb24tY29sb3JzIHAtMSAtbXItMVwiXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgYXJpYS1sYWJlbD1cIkRlbGV0ZSBpdGVtXCJcbiAgICAgICAgICAgICAgICAgICAgICAgICAgICA+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgPFRyYXNoMiBjbGFzc05hbWU9XCJ3LTQgaC00XCIgLz5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2J1dHRvbj5cbiAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICkpXG4gICAgICAgICAgICAgICAgICAgICl9XG4gICAgICAgICAgICAgICAgPC9kaXY+XG5cbiAgICAgICAgICAgICAgICB7LyogRmxvYXRpbmcgQWN0aW9uIEJ1dHRvbiAoRkFCKSAqL31cbiAgICAgICAgICAgICAgICB7IWlzRm9ybU9wZW4gJiYgKFxuICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cImZpeGVkIGJvdHRvbS02IHJpZ2h0LTYgei0yMCBtYXgtdy1tZCBteC1hdXRvIHctZnVsbCBwb2ludGVyLWV2ZW50cy1ub25lIGZsZXgganVzdGlmeS1lbmQgcHgtNlwiPlxuICAgICAgICAgICAgICAgICAgICA8YnV0dG9uXG4gICAgICAgICAgICAgICAgICAgICAgICBvbkNsaWNrPXsoKSA9PiBzZXRJc0Zvcm1PcGVuKHRydWUpfVxuICAgICAgICAgICAgICAgICAgICAgICAgY2xhc3NOYW1lPVwicG9pbnRlci1ldmVudHMtYXV0byBiZy1pbmRpZ28tNjAwIGhvdmVyOmJnLWluZGlnby03MDAgdGV4dC13aGl0ZSBwLTQgcm91bmRlZC1mdWxsIHNoYWRvdy14bCBob3ZlcjpzaGFkb3ctMnhsIHRyYW5zaXRpb24tYWxsIHRyYW5zZm9ybSBob3ZlcjpzY2FsZS0xMDUgYWN0aXZlOnNjYWxlLTk1IGZsZXggaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyXCJcbiAgICAgICAgICAgICAgICAgICAgPlxuICAgICAgICAgICAgICAgICAgICAgICAgPFBsdXMgY2xhc3NOYW1lPVwidy04IGgtOFwiIC8+XG4gICAgICAgICAgICAgICAgICAgIDwvYnV0dG9uPlxuICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICAgICApfVxuXG4gICAgICAgICAgICAgICAgey8qIEFkZCBJdGVtIE1vZGFsL1NoZWV0ICovfVxuICAgICAgICAgICAgICAgIHtpc0Zvcm1PcGVuICYmIChcbiAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJmaXhlZCBpbnNldC0wIHotMzAgZmxleCBpdGVtcy1lbmQgc206aXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyIGJnLWJsYWNrLzUwIGJhY2tkcm9wLWJsdXItc20gcC00XCI+XG4gICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiYmctd2hpdGUgdy1mdWxsIG1heC13LW1kIHJvdW5kZWQtMnhsIHNoYWRvdy0yeGwgb3ZlcmZsb3ctaGlkZGVuXCI+XG4gICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cInAtNCBib3JkZXItYiBib3JkZXItc2xhdGUtMTAwIGZsZXgganVzdGlmeS1iZXR3ZWVuIGl0ZW1zLWNlbnRlciBiZy1zbGF0ZS01MFwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgPGgyIGNsYXNzTmFtZT1cImZvbnQtYm9sZCB0ZXh0LWxnIHRleHQtc2xhdGUtODAwXCI+QWRkIE5ldyBJdGVtPC9oMj5cbiAgICAgICAgICAgICAgICAgICAgICAgIDxidXR0b24gXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DbGljaz17KCkgPT4gc2V0SXNGb3JtT3BlbihmYWxzZSl9XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgY2xhc3NOYW1lPVwidGV4dC1zbGF0ZS00MDAgaG92ZXI6dGV4dC1zbGF0ZS02MDAgYmctd2hpdGUgcC0xIHJvdW5kZWQtZnVsbCBib3JkZXIgYm9yZGVyLXNsYXRlLTIwMFwiXG4gICAgICAgICAgICAgICAgICAgICAgICA+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgPFggY2xhc3NOYW1lPVwidy01IGgtNVwiIC8+XG4gICAgICAgICAgICAgICAgICAgICAgICA8L2J1dHRvbj5cbiAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgXG4gICAgICAgICAgICAgICAgICAgICAgICA8Zm9ybSBvblN1Ym1pdD17aGFuZGxlQWRkSXRlbX0gY2xhc3NOYW1lPVwicC01IHNwYWNlLXktNFwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgPGRpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8bGFiZWwgY2xhc3NOYW1lPVwiYmxvY2sgdGV4dC1zbSBmb250LW1lZGl1bSB0ZXh0LXNsYXRlLTYwMCBtYi0xXCI+RGVzY3JpcHRpb248L2xhYmVsPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxpbnB1dFxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIHR5cGU9XCJ0ZXh0XCJcbiAgICAgICAgICAgICAgICAgICAgICAgICAgICBwbGFjZWhvbGRlcj1cImUuZy4sIFBhcnR5IEhhdHNcIlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIGF1dG9Gb2N1c1xuICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNsYXNzTmFtZT1cInctZnVsbCBweC00IHB5LTMgcm91bmRlZC1sZyBib3JkZXIgYm9yZGVyLXNsYXRlLTMwMCBmb2N1czpib3JkZXItaW5kaWdvLTUwMCBmb2N1czpyaW5nLTIgZm9jdXM6cmluZy1pbmRpZ28tMjAwIG91dGxpbmUtbm9uZSB0cmFuc2l0aW9uLWFsbCB0ZXh0LWxnXCJcbiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWx1ZT17bmV3SXRlbS5kZXNjcmlwdGlvbn1cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbkNoYW5nZT17KGUpID0+IHNldE5ld0l0ZW0oey4uLm5ld0l0ZW0sIGRlc2NyaXB0aW9uOiBlLnRhcmdldC52YWx1ZX0pfVxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8+XG4gICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cblxuICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJmbGV4IGdhcC00XCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJ3LTEvM1wiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxsYWJlbCBjbGFzc05hbWU9XCJibG9jayB0ZXh0LXNtIGZvbnQtbWVkaXVtIHRleHQtc2xhdGUtNjAwIG1iLTFcIj5RdHk8L2xhYmVsPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxpbnB1dFxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0eXBlPVwibnVtYmVyXCJcbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcGxhY2Vob2xkZXI9XCIxXCJcbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY2xhc3NOYW1lPVwidy1mdWxsIHB4LTQgcHktMyByb3VuZGVkLWxnIGJvcmRlciBib3JkZXItc2xhdGUtMzAwIGZvY3VzOmJvcmRlci1pbmRpZ28tNTAwIGZvY3VzOnJpbmctMiBmb2N1czpyaW5nLWluZGlnby0yMDAgb3V0bGluZS1ub25lIHRyYW5zaXRpb24tYWxsIHRleHQtbGdcIlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWx1ZT17bmV3SXRlbS5xdWFudGl0eX1cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DaGFuZ2U9eyhlKSA9PiBzZXROZXdJdGVtKHsuLi5uZXdJdGVtLCBxdWFudGl0eTogZS50YXJnZXQudmFsdWV9KX1cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAvPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiZmxleC0xXCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgPGxhYmVsIGNsYXNzTmFtZT1cImJsb2NrIHRleHQtc20gZm9udC1tZWRpdW0gdGV4dC1zbGF0ZS02MDAgbWItMVwiPlByaWNlIHBlciBJdGVtPC9sYWJlbD5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cInJlbGF0aXZlXCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiYWJzb2x1dGUgbGVmdC0zIHRvcC0xLzIgLXRyYW5zbGF0ZS15LTEvMiB0ZXh0LXNsYXRlLTQwMFwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPFRhZyBjbGFzc05hbWU9XCJ3LTQgaC00XCIgLz5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxpbnB1dFxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0eXBlPVwibnVtYmVyXCJcbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc3RlcD1cIjAuMDFcIlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBwbGFjZWhvbGRlcj1cIjAuMDBcIlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBjbGFzc05hbWU9XCJ3LWZ1bGwgcGwtOSBwci00IHB5LTMgcm91bmRlZC1sZyBib3JkZXIgYm9yZGVyLXNsYXRlLTMwMCBmb2N1czpib3JkZXItaW5kaWdvLTUwMCBmb2N1czpyaW5nLTIgZm9jdXM6cmluZy1pbmRpZ28tMjAwIG91dGxpbmUtbm9uZSB0cmFuc2l0aW9uLWFsbCB0ZXh0LWxnXCJcbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsdWU9e25ld0l0ZW0udW5pdFByaWNlfVxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbkNoYW5nZT17KGUpID0+IHNldE5ld0l0ZW0oey4uLm5ld0l0ZW0sIHVuaXRQcmljZTogZS50YXJnZXQudmFsdWV9KX1cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLz5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuXG4gICAgICAgICAgICAgICAgICAgICAgICA8ZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxsYWJlbCBjbGFzc05hbWU9XCJibG9jayB0ZXh0LXNtIGZvbnQtbWVkaXVtIHRleHQtc2xhdGUtNjAwIG1iLTFcIj5Ub3RhbCBDb3N0IChBdXRvLWNhbGMpPC9sYWJlbD5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cInJlbGF0aXZlXCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJhYnNvbHV0ZSBsZWZ0LTMgdG9wLTEvMiAtdHJhbnNsYXRlLXktMS8yIHRleHQtc2xhdGUtNDAwXCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxEb2xsYXJTaWduIGNsYXNzTmFtZT1cInctNSBoLTVcIiAvPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxpbnB1dFxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0eXBlPVwibnVtYmVyXCJcbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc3RlcD1cIjAuMDFcIlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBwbGFjZWhvbGRlcj1cIjAuMDBcIlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBjbGFzc05hbWU9XCJ3LWZ1bGwgcGwtMTAgcHItNCBweS0zIHJvdW5kZWQtbGcgYm9yZGVyIGJvcmRlci1zbGF0ZS0zMDAgYmctc2xhdGUtNTAgZm9jdXM6Ymctd2hpdGUgZm9jdXM6Ym9yZGVyLWluZGlnby01MDAgZm9jdXM6cmluZy0yIGZvY3VzOnJpbmctaW5kaWdvLTIwMCBvdXRsaW5lLW5vbmUgdHJhbnNpdGlvbi1hbGwgdGV4dC1sZyBmb250LWJvbGQgdGV4dC1zbGF0ZS03MDBcIlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWx1ZT17bmV3SXRlbS5wcmljZX1cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DaGFuZ2U9eyhlKSA9PiBzZXROZXdJdGVtKHsuLi5uZXdJdGVtLCBwcmljZTogZS50YXJnZXQudmFsdWV9KX1cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAvPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG5cbiAgICAgICAgICAgICAgICAgICAgICAgIDxidXR0b25cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0eXBlPVwic3VibWl0XCJcbiAgICAgICAgICAgICAgICAgICAgICAgICAgICBkaXNhYmxlZD17IW5ld0l0ZW0uZGVzY3JpcHRpb24gfHwgIW5ld0l0ZW0ucHJpY2V9XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgY2xhc3NOYW1lPVwidy1mdWxsIGJnLWluZGlnby02MDAgZGlzYWJsZWQ6Ymctc2xhdGUtMzAwIGhvdmVyOmJnLWluZGlnby03MDAgdGV4dC13aGl0ZSBmb250LWJvbGQgcHktNCByb3VuZGVkLXhsIHNoYWRvdy1tZCB0cmFuc2l0aW9uLWFsbCBtdC0yIGZsZXggaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyIGdhcC0yXCJcbiAgICAgICAgICAgICAgICAgICAgICAgID5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8U2F2ZSBjbGFzc05hbWU9XCJ3LTUgaC01XCIgLz5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICBBZGQgSXRlbVxuICAgICAgICAgICAgICAgICAgICAgICAgPC9idXR0b24+XG4gICAgICAgICAgICAgICAgICAgICAgICA8L2Zvcm0+XG4gICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICAgICApfVxuICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgKTtcbiAgICAgICAgfVxuXG4gICAgICAgIGNvbnN0IHJvb3QgPSBSZWFjdERPTS5jcmVhdGVSb290KGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdyb290JykpO1xuICAgICAgICByb290LnJlbmRlcig8QXBwIC8+KTtcbiAgICAiXSwibWFwcGluZ3MiOiI7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7QUFDUSxJQUFBQSxNQUFBLEdBQWdDQyxLQUFLO0VBQTdCQyxRQUFRLEdBQUFGLE1BQUEsQ0FBUkUsUUFBUTtFQUFFQyxTQUFTLEdBQUFILE1BQUEsQ0FBVEcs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</script></head>
+<body class="bg-slate-50 text-slate-800 font-sans">
+    <div id="root"><div class="min-h-screen bg-slate-50 pb-24"><div class="bg-white shadow-sm sticky top-0 z-10"><div class="max-w-md mx-auto px-4 py-4"><div class="flex justify-between items-center mb-2"><h1 class="text-xl font-bold text-indigo-600 flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>Nat's Party</h1><button class="text-xs text-slate-400 hover:text-red-500">Reset</button></div><div class="bg-indigo-600 rounded-xl p-4 text-white shadow-lg flex justify-between items-center transform transition-all active:scale-95"><div><p class="text-indigo-100 text-sm font-medium">Total Expenses</p><p class="text-3xl font-bold">$31.32</p></div><div class="bg-white/20 p-2 rounded-lg backdrop-blur-sm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-8 h-8 text-white"><rect x="4" y="2" width="16" height="20" rx="2"></rect><line x1="8" y1="6" x2="16" y2="6"></line><line x1="16" y1="14" x2="16" y2="18"></line><path d="M16 10h.01"></path><path d="M12 10h.01"></path><path d="M8 10h.01"></path><path d="M12 14h.01"></path><path d="M8 14h.01"></path><path d="M12 18h.01"></path><path d="M8 18h.01"></path></svg></div></div></div></div><div class="max-w-md mx-auto px-4 py-4 space-y-3"><div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100 flex justify-between items-center"><div class="flex-1 min-w-0 mr-4"><h3 class="font-semibold text-slate-800 truncate">Candles</h3><div class="flex items-center gap-3 mt-1"><span class="text-xs font-medium bg-slate-100 text-slate-600 px-2 py-0.5 rounded-full">Qty: 2</span><span class="text-xs text-slate-400">($1.99 ea)</span></div></div><div class="flex flex-col items-end gap-2"><span class="font-bold text-lg text-slate-700">$3.98</span><button class="text-slate-300 hover:text-red-500 transition-colors p-1 -mr-1" aria-label="Delete item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path><line x1="10" y1="11" x2="10" y2="17"></line><line x1="14" y1="11" x2="14" y2="17"></line></svg></button></div></div><div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100 flex justify-between items-center"><div class="flex-1 min-w-0 mr-4"><h3 class="font-semibold text-slate-800 truncate">Paper plates</h3><div class="flex items-center gap-3 mt-1"><span class="text-xs font-medium bg-slate-100 text-slate-600 px-2 py-0.5 rounded-full">Qty: 2</span><span class="text-xs text-slate-400">($4.00 ea)</span></div></div><div class="flex flex-col items-end gap-2"><span class="font-bold text-lg text-slate-700">$8.00</span><button class="text-slate-300 hover:text-red-500 transition-colors p-1 -mr-1" aria-label="Delete item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path><line x1="10" y1="11" x2="10" y2="17"></line><line x1="14" y1="11" x2="14" y2="17"></line></svg></button></div></div><div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100 flex justify-between items-center"><div class="flex-1 min-w-0 mr-4"><h3 class="font-semibold text-slate-800 truncate">Balloons</h3><div class="flex items-center gap-3 mt-1"><span class="text-xs font-medium bg-slate-100 text-slate-600 px-2 py-0.5 rounded-full">Qty: 3</span><span class="text-xs text-slate-400">($1.50 ea)</span></div></div><div class="flex flex-col items-end gap-2"><span class="font-bold text-lg text-slate-700">$4.50</span><button class="text-slate-300 hover:text-red-500 transition-colors p-1 -mr-1" aria-label="Delete item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path><line x1="10" y1="11" x2="10" y2="17"></line><line x1="14" y1="11" x2="14" y2="17"></line></svg></button></div></div><div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100 flex justify-between items-center"><div class="flex-1 min-w-0 mr-4"><h3 class="font-semibold text-slate-800 truncate">headband</h3><div class="flex items-center gap-3 mt-1"><span class="text-xs font-medium bg-slate-100 text-slate-600 px-2 py-0.5 rounded-full">Qty: 1</span><span class="text-xs text-slate-400">($5.99 ea)</span></div></div><div class="flex flex-col items-end gap-2"><span class="font-bold text-lg text-slate-700">$5.99</span><button class="text-slate-300 hover:text-red-500 transition-colors p-1 -mr-1" aria-label="Delete item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path><line x1="10" y1="11" x2="10" y2="17"></line><line x1="14" y1="11" x2="14" y2="17"></line></svg></button></div></div><div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100 flex justify-between items-center"><div class="flex-1 min-w-0 mr-4"><h3 class="font-semibold text-slate-800 truncate">Spaghetti noodles</h3><div class="flex items-center gap-3 mt-1"><span class="text-xs font-medium bg-slate-100 text-slate-600 px-2 py-0.5 rounded-full">Qty: 5</span><span class="text-xs text-slate-400">($1.77 ea)</span></div></div><div class="flex flex-col items-end gap-2"><span class="font-bold text-lg text-slate-700">$8.85</span><button class="text-slate-300 hover:text-red-500 transition-colors p-1 -mr-1" aria-label="Delete item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path><line x1="10" y1="11" x2="10" y2="17"></line><line x1="14" y1="11" x2="14" y2="17"></line></svg></button></div></div></div><div class="fixed bottom-6 right-6 z-20 max-w-md mx-auto w-full pointer-events-none flex justify-end px-6"><button class="pointer-events-auto bg-indigo-600 hover:bg-indigo-700 text-white p-4 rounded-full shadow-xl hover:shadow-2xl transition-all transform hover:scale-105 active:scale-95 flex items-center justify-center"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-8 h-8"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></button></div></div></div>
+
+    <script type="text/babel">
+        const { useState, useEffect } = React;
+
+        // --- ICON COMPONENTS (Inline SVGs to remove external dependencies) ---
+        const Icon = ({ path, className }) => (
+            <svg 
+                xmlns="http://www.w3.org/2000/svg" 
+                viewBox="0 0 24 24" 
+                fill="none" 
+                stroke="currentColor" 
+                strokeWidth="2" 
+                strokeLinecap="round" 
+                strokeLinejoin="round" 
+                className={className}
+            >
+                {path}
+            </svg>
+        );
+
+        const Plus = (props) => <Icon {...props} path={<><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></>} />;
+        const Trash2 = (props) => <Icon {...props} path={<><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path><line x1="10" y1="11" x2="10" y2="17"></line><line x1="14" y1="11" x2="14" y2="17"></line></>} />;
+        const ShoppingBag = (props) => <Icon {...props} path={<><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></>} />;
+        const DollarSign = (props) => <Icon {...props} path={<><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></>} />;
+        const Calculator = (props) => <Icon {...props} path={<><rect x="4" y="2" width="16" height="20" rx="2"></rect><line x1="8" y1="6" x2="16" y2="6"></line><line x1="16" y1="14" x2="16" y2="18"></line><path d="M16 10h.01"></path><path d="M12 10h.01"></path><path d="M8 10h.01"></path><path d="M12 14h.01"></path><path d="M8 14h.01"></path><path d="M12 18h.01"></path><path d="M8 18h.01"></path></>} />;
+        const Save = (props) => <Icon {...props} path={<><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path><polyline points="17 21 17 13 7 13 7 21"></polyline><polyline points="7 3 7 8 15 8"></polyline></>} />;
+        const X = (props) => <Icon {...props} path={<><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></>} />;
+        const Tag = (props) => <Icon {...props} path={<><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></>} />;
+
+        // --- MAIN APPLICATION COMPONENT ---
+        function App() {
+            const initialData = [
+                { id: 1, description: 'Candles', quantity: 2, price: 3.98 },
+                { id: 2, description: 'Paper plates', quantity: 2, price: 8.00 },
+                { id: 3, description: 'Balloons', quantity: 3, price: 4.50 },
+                { id: 4, description: 'headband', quantity: 1, price: 5.99 },
+                { id: 5, description: 'Spaghetti noodles', quantity: 5, price: 8.85 },
+            ];
+
+            const [items, setItems] = useState(() => {
+                try {
+                    const saved = localStorage.getItem('nats-party-items');
+                    return saved ? JSON.parse(saved) : initialData;
+                } catch (e) {
+                    return initialData;
+                }
+            });
+
+            const [isFormOpen, setIsFormOpen] = useState(false);
+            const [newItem, setNewItem] = useState({ description: '', quantity: '', unitPrice: '', price: '' });
+
+            useEffect(() => {
+                try {
+                    localStorage.setItem('nats-party-items', JSON.stringify(items));
+                } catch (e) {
+                    console.warn("Could not save to localStorage (might be in private mode or file:// protocol)");
+                }
+            }, [items]);
+
+            const totalCost = items.reduce((sum, item) => sum + parseFloat(item.price || 0), 0);
+
+            // Auto-calculate total price logic
+            useEffect(() => {
+                const qty = parseFloat(newItem.quantity);
+                const unit = parseFloat(newItem.unitPrice);
+                
+                if (!isNaN(qty) && !isNaN(unit)) {
+                setNewItem(prev => ({ ...prev, price: (qty * unit).toFixed(2) }));
+                }
+            }, [newItem.quantity, newItem.unitPrice]);
+
+            const handleAddItem = (e) => {
+                e.preventDefault();
+                if (!newItem.description || !newItem.price) return;
+
+                const item = {
+                    id: Date.now(),
+                    description: newItem.description,
+                    quantity: parseFloat(newItem.quantity) || 1, 
+                    price: parseFloat(newItem.price),
+                };
+
+                setItems([...items, item]);
+                setNewItem({ description: '', quantity: '', unitPrice: '', price: '' });
+                setIsFormOpen(false);
+            };
+
+            const handleDelete = (id) => {
+                setItems(items.filter(item => item.id !== id));
+            };
+
+            const formatCurrency = (val) => {
+                return new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' }).format(val);
+            };
+
+            return (
+                <div className="min-h-screen bg-slate-50 pb-24">
+                
+                {/* Header & Total Banner */}
+                <div className="bg-white shadow-sm sticky top-0 z-10">
+                    <div className="max-w-md mx-auto px-4 py-4">
+                    <div className="flex justify-between items-center mb-2">
+                        <h1 className="text-xl font-bold text-indigo-600 flex items-center gap-2">
+                        <ShoppingBag className="w-6 h-6" />
+                        Nat's Party
+                        </h1>
+                        <button 
+                        onClick={() => {
+                            if(window.confirm('Reset to original CSV data? This clears changes.')) {
+                            setItems(initialData);
+                            }
+                        }}
+                        className="text-xs text-slate-400 hover:text-red-500"
+                        >
+                        Reset
+                        </button>
+                    </div>
+                    
+                    <div className="bg-indigo-600 rounded-xl p-4 text-white shadow-lg flex justify-between items-center transform transition-all active:scale-95">
+                        <div>
+                        <p className="text-indigo-100 text-sm font-medium">Total Expenses</p>
+                        <p className="text-3xl font-bold">{formatCurrency(totalCost)}</p>
+                        </div>
+                        <div className="bg-white/20 p-2 rounded-lg backdrop-blur-sm">
+                        <Calculator className="w-8 h-8 text-white" />
+                        </div>
+                    </div>
+                    </div>
+                </div>
+
+                {/* Items List */}
+                <div className="max-w-md mx-auto px-4 py-4 space-y-3">
+                    {items.length === 0 ? (
+                    <div className="text-center py-10 text-slate-400">
+                        <p>No items yet.</p>
+                        <p className="text-sm">Tap the + button to add one.</p>
+                    </div>
+                    ) : (
+                    items.map((item) => (
+                        <div key={item.id} className="bg-white p-4 rounded-xl shadow-sm border border-slate-100 flex justify-between items-center">
+                        <div className="flex-1 min-w-0 mr-4">
+                            <h3 className="font-semibold text-slate-800 truncate">{item.description}</h3>
+                            <div className="flex items-center gap-3 mt-1">
+                            <span className="text-xs font-medium bg-slate-100 text-slate-600 px-2 py-0.5 rounded-full">
+                                Qty: {item.quantity}
+                            </span>
+                            {item.quantity > 0 && (
+                                <span className="text-xs text-slate-400">
+                                ({formatCurrency(item.price / item.quantity)} ea)
+                                </span>
+                            )}
+                            </div>
+                        </div>
+                        
+                        <div className="flex flex-col items-end gap-2">
+                            <span className="font-bold text-lg text-slate-700">{formatCurrency(item.price)}</span>
+                            <button 
+                            onClick={() => handleDelete(item.id)}
+                            className="text-slate-300 hover:text-red-500 transition-colors p-1 -mr-1"
+                            aria-label="Delete item"
+                            >
+                            <Trash2 className="w-4 h-4" />
+                            </button>
+                        </div>
+                        </div>
+                    ))
+                    )}
+                </div>
+
+                {/* Floating Action Button (FAB) */}
+                {!isFormOpen && (
+                    <div className="fixed bottom-6 right-6 z-20 max-w-md mx-auto w-full pointer-events-none flex justify-end px-6">
+                    <button
+                        onClick={() => setIsFormOpen(true)}
+                        className="pointer-events-auto bg-indigo-600 hover:bg-indigo-700 text-white p-4 rounded-full shadow-xl hover:shadow-2xl transition-all transform hover:scale-105 active:scale-95 flex items-center justify-center"
+                    >
+                        <Plus className="w-8 h-8" />
+                    </button>
+                    </div>
+                )}
+
+                {/* Add Item Modal/Sheet */}
+                {isFormOpen && (
+                    <div className="fixed inset-0 z-30 flex items-end sm:items-center justify-center bg-black/50 backdrop-blur-sm p-4">
+                    <div className="bg-white w-full max-w-md rounded-2xl shadow-2xl overflow-hidden">
+                        <div className="p-4 border-b border-slate-100 flex justify-between items-center bg-slate-50">
+                        <h2 className="font-bold text-lg text-slate-800">Add New Item</h2>
+                        <button 
+                            onClick={() => setIsFormOpen(false)}
+                            className="text-slate-400 hover:text-slate-600 bg-white p-1 rounded-full border border-slate-200"
+                        >
+                            <X className="w-5 h-5" />
+                        </button>
+                        </div>
+                        
+                        <form onSubmit={handleAddItem} className="p-5 space-y-4">
+                        <div>
+                            <label className="block text-sm font-medium text-slate-600 mb-1">Description</label>
+                            <input
+                            type="text"
+                            placeholder="e.g., Party Hats"
+                            autoFocus
+                            className="w-full px-4 py-3 rounded-lg border border-slate-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none transition-all text-lg"
+                            value={newItem.description}
+                            onChange={(e) => setNewItem({...newItem, description: e.target.value})}
+                            />
+                        </div>
+
+                        <div className="flex gap-4">
+                            <div className="w-1/3">
+                            <label className="block text-sm font-medium text-slate-600 mb-1">Qty</label>
+                            <input
+                                type="number"
+                                placeholder="1"
+                                className="w-full px-4 py-3 rounded-lg border border-slate-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none transition-all text-lg"
+                                value={newItem.quantity}
+                                onChange={(e) => setNewItem({...newItem, quantity: e.target.value})}
+                            />
+                            </div>
+                            <div className="flex-1">
+                            <label className="block text-sm font-medium text-slate-600 mb-1">Price per Item</label>
+                            <div className="relative">
+                                <div className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400">
+                                    <Tag className="w-4 h-4" />
+                                </div>
+                                <input
+                                type="number"
+                                step="0.01"
+                                placeholder="0.00"
+                                className="w-full pl-9 pr-4 py-3 rounded-lg border border-slate-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none transition-all text-lg"
+                                value={newItem.unitPrice}
+                                onChange={(e) => setNewItem({...newItem, unitPrice: e.target.value})}
+                                />
+                            </div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label className="block text-sm font-medium text-slate-600 mb-1">Total Cost (Auto-calc)</label>
+                            <div className="relative">
+                            <div className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400">
+                                <DollarSign className="w-5 h-5" />
+                            </div>
+                            <input
+                                type="number"
+                                step="0.01"
+                                placeholder="0.00"
+                                className="w-full pl-10 pr-4 py-3 rounded-lg border border-slate-300 bg-slate-50 focus:bg-white focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none transition-all text-lg font-bold text-slate-700"
+                                value={newItem.price}
+                                onChange={(e) => setNewItem({...newItem, price: e.target.value})}
+                            />
+                            </div>
+                        </div>
+
+                        <button
+                            type="submit"
+                            disabled={!newItem.description || !newItem.price}
+                            className="w-full bg-indigo-600 disabled:bg-slate-300 hover:bg-indigo-700 text-white font-bold py-4 rounded-xl shadow-md transition-all mt-2 flex items-center justify-center gap-2"
+                        >
+                            <Save className="w-5 h-5" />
+                            Add Item
+                        </button>
+                        </form>
+                    </div>
+                    </div>
+                )}
+                </div>
+            );
+        }
+
+        const root = ReactDOM.createRoot(document.getElementById('root'));
+        root.render(<App />);
+    </script>
+
+</body></html>
